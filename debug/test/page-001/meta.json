@@ -1,0 +1,66 @@
+{
+  "source_image": "/Users/martinoguggiari/preprocessing/debug/test/rendered_pages/render-001.png",
+  "render_dpi": 300,
+  "input_size": [
+    2171,
+    3508
+  ],
+  "rectified_size": [
+    2134,
+    3111
+  ],
+  "deskew_angle_deg": 0.36209776997566223,
+  "deskew_method": "structural_hough",
+  "deskew_line_angle_deg": 0.36209776997566223,
+  "deskew_line_candidate_count": 110,
+  "deskew_line_selected_count": 5,
+  "deskew_line_inlier_count": 5,
+  "final_mode": "normalized_grayscale",
+  "final_size": [
+    2105,
+    3076
+  ],
+  "dpi": [
+    299.9994,
+    299.9994
+  ],
+  "predicted_polygon": [
+    [
+      -47.513484954833984,
+      383.3919982910156
+    ],
+    [
+      1961.782470703125,
+      207.29368591308594
+    ],
+    [
+      2016.437744140625,
+      2611.40478515625
+    ],
+    [
+      78.4868392944336,
+      2939.506591796875
+    ]
+  ],
+  "warp_polygon": [
+    [
+      0.0,
+      256.8434143066406
+    ],
+    [
+      2019.579345703125,
+      151.65711975097656
+    ],
+    [
+      2170.0,
+      3258.573974609375
+    ],
+    [
+      38.86089324951172,
+      3363.760498046875
+    ]
+  ],
+  "skip_rectify": false,
+  "model_type": "point",
+  "model_cfg": "lcnet050"
+}
